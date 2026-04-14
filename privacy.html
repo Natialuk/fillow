@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Fillow</title>
+  <style>
+    :root {
+      --primary: #4648d4;
+      --bg: #f9f9ff;
+      --surface: #ffffff;
+      --text: #141b2b;
+      --text-muted: #464554;
+      --border: #e1e8fd;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 0 16px 60px;
+    }
+
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 20px 0;
+      margin-bottom: 48px;
+    }
+
+    header .inner {
+      max-width: 720px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+    }
+
+    .brand {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--primary);
+      letter-spacing: -0.02em;
+    }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .effective-date {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 40px;
+    }
+
+    .highlight-box {
+      background: #e8f5e9;
+      border: 1.5px solid #81c784;
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-bottom: 40px;
+    }
+
+    .highlight-box p {
+      font-size: 15px;
+      font-weight: 600;
+      color: #1b5e20;
+      margin: 0;
+    }
+
+    h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text);
+      margin: 36px 0 10px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    p {
+      font-size: 15px;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin-bottom: 14px;
+    }
+
+    ul li {
+      font-size: 15px;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 14px;
+      font-size: 14px;
+    }
+
+    th {
+      background: var(--bg);
+      text-align: left;
+      padding: 10px 14px;
+      font-weight: 700;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    td {
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      vertical-align: top;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+
+    footer {
+      max-width: 720px;
+      margin: 60px auto 0;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="inner">
+    <img class="logo" src="icons/icon128.png" alt="Fillow logo">
+    <span class="brand">Fillow</span>
+  </div>
+</header>
+
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="effective-date">Effective date: April 14, 2026</p>
+
+  <div class="highlight-box">
+    <p>
+      🔒 Fillow collects no personal data. Everything you enter stays on your
+      device — nothing is ever sent to any server, third party, or external service.
+    </p>
+  </div>
+
+  <h2>1. What Fillow Does</h2>
+  <p>
+    Fillow is a Chrome browser extension that helps you save and auto-fill
+    repeated web forms. You map fields on a page once, optionally save values
+    for those fields, and Fillow fills them for you on demand.
+  </p>
+
+  <h2>2. Data We Collect</h2>
+  <p><strong>We collect nothing.</strong> Fillow does not:</p>
+  <ul>
+    <li>Collect, transmit, or store any personal information on external servers.</li>
+    <li>Use analytics, tracking pixels, or crash-reporting services.</li>
+    <li>Require or create any user account.</li>
+    <li>Read page content beyond what is necessary to locate and fill form fields.</li>
+  </ul>
+
+  <h2>3. Data Stored Locally on Your Device</h2>
+  <p>
+    Fillow saves the following information exclusively in your browser's local
+    storage (<code>chrome.storage.local</code>). This data never leaves your device.
+  </p>
+  <table>
+    <tr>
+      <th>What is stored</th>
+      <th>Why</th>
+    </tr>
+    <tr>
+      <td>CSS selectors for form fields you mapped</td>
+      <td>So Fillow knows which element on the page corresponds to each role</td>
+    </tr>
+    <tr>
+      <td>Values you choose to save per field role</td>
+      <td>So Fillow can fill the form automatically when you click Fill Form</td>
+    </tr>
+    <tr>
+      <td>The hostname of each site you mapped</td>
+      <td>So Fillow knows which mapping to load for a given site</td>
+    </tr>
+    <tr>
+      <td>Names you assign to mappings</td>
+      <td>So you can distinguish between multiple mappings for the same site</td>
+    </tr>
+  </table>
+  <p>
+    You can delete any or all of this data at any time directly from the Fillow
+    popup, or by clearing the extension's storage from
+    <em>chrome://extensions → Fillow → Details → Clear site data</em>.
+  </p>
+
+  <h2>4. Permissions Explained</h2>
+  <table>
+    <tr>
+      <th>Permission</th>
+      <th>Why Fillow needs it</th>
+    </tr>
+    <tr>
+      <td><code>storage</code></td>
+      <td>To save your field mappings and values locally on your device</td>
+    </tr>
+    <tr>
+      <td><code>activeTab</code></td>
+      <td>To communicate with the page you are currently viewing so Fillow can map or fill its form fields</td>
+    </tr>
+    <tr>
+      <td>Access to all websites (<code>&lt;all_urls&gt;</code>)</td>
+      <td>
+        Fillow is a general-purpose form filler — it must be able to operate on
+        any site you choose. It only activates when you explicitly click the
+        extension icon or start a mapping session. It does not read or monitor
+        pages in the background.
+      </td>
+    </tr>
+  </table>
+
+  <h2>5. Third-Party Services</h2>
+  <p>
+    Fillow does not integrate with or send data to any third-party service.
+    No analytics platform, advertising network, or cloud provider receives
+    any information from this extension.
+  </p>
+  <p>
+    The only outbound network activity that may occur is loading a site's
+    favicon image when displaying the tab switcher inside the popup. This is
+    a standard browser image request identical to what Chrome itself performs;
+    no user data is attached.
+  </p>
+
+  <h2>6. Children's Privacy</h2>
+  <p>
+    Fillow does not collect any information from anyone, including children
+    under the age of 13. The extension has no registration, no accounts, and
+    no data submission of any kind.
+  </p>
+
+  <h2>7. Changes to This Policy</h2>
+  <p>
+    If this privacy policy changes, the updated version will be published at
+    this URL with a new effective date. Because Fillow collects no data,
+    changes are expected to be minimal.
+  </p>
+
+  <h2>8. Contact</h2>
+  <p>
+    Questions or concerns? Open an issue on the
+    <a href="https://github.com/Natialuk/fillow" target="_blank" rel="noopener">
+      Fillow GitHub repository
+    </a>.
+  </p>
+</main>
+
+<footer>
+  &copy; 2026 Fillow. Built with privacy by design.
+</footer>
+
+</body>
+</html>
